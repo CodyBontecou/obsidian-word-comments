@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-word-comments",
+  "name": "Word-Style Comments",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Add Word-style inline comments to your notes using ==highlight==%%comment%% syntax with a sidebar panel.",
+  "author": "Cody Bontecou",
+  "isDesktopOnly": false
+}

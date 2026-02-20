@@ -1,0 +1,200 @@
+/* ─── Word-Style Comments Sidebar ───────────────────────────────────────── */
+
+.word-comments-sidebar {
+  padding: 8px 0;
+  font-size: 13px;
+  user-select: none;
+}
+
+.word-comments-sidebar-empty {
+  color: var(--text-muted);
+  padding: 12px 16px;
+  font-style: italic;
+}
+
+/* ── Section ────────────────────────────────────────────────────────────── */
+
+.word-comments-sidebar-section {
+  margin-bottom: 4px;
+}
+
+.word-comments-sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-normal);
+  border-radius: 4px;
+}
+
+.word-comments-sidebar-header:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.word-comments-sidebar-chevron {
+  display: flex;
+  align-items: center;
+  color: var(--text-faint);
+  transition: transform 150ms ease;
+}
+
+.word-comments-sidebar-chevron svg {
+  width: 14px;
+  height: 14px;
+}
+
+.word-comments-sidebar-header-icon {
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+}
+
+.word-comments-sidebar-header-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.word-comments-sidebar-header-text {
+  flex: 1;
+}
+
+/* ── Item rows ──────────────────────────────────────────────────────────── */
+
+.word-comments-sidebar-list {
+  padding: 0 4px;
+}
+
+.word-comments-sidebar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 12px 8px 36px;
+  cursor: pointer;
+  border-radius: 4px;
+  line-height: 1.5;
+  border-left: 3px solid var(--interactive-accent, #ffd54f);
+  margin-bottom: 2px;
+}
+
+.word-comments-sidebar-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.word-comments-sidebar-item-highlight {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.word-comments-sidebar-item-highlight-text {
+  font-weight: 600;
+  color: var(--text-normal);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.word-comments-sidebar-item-comment {
+  color: var(--text-muted);
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.word-comments-sidebar-item-line {
+  font-size: 11px;
+  color: var(--text-faint);
+  flex-shrink: 0;
+  align-self: flex-end;
+}
+
+/* ── CM6 Live Preview ───────────────────────────────────────────────────── */
+
+.word-comments-cm-highlight {
+  /* border-bottom is set inline via the ViewPlugin */
+}
+
+.word-comments-tooltip-icon {
+  font-size: 12px;
+  cursor: default;
+  margin-left: 2px;
+  vertical-align: super;
+  position: relative;
+}
+
+.word-comments-tooltip-icon:hover::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--background-primary-alt);
+  color: var(--text-normal);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  pointer-events: none;
+}
+
+/* ── Reading Mode ───────────────────────────────────────────────────────── */
+
+.word-comments-reading-highlight {
+  /* border-bottom is set inline via the post-processor */
+  cursor: default;
+  position: relative;
+}
+
+.word-comments-has-tooltip:hover::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--background-primary-alt);
+  color: var(--text-normal);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  pointer-events: none;
+}
+
+.word-comments-reading-icon {
+  font-size: 12px;
+  cursor: default;
+  margin-left: 2px;
+  vertical-align: super;
+}
+
+/* ── Modal ──────────────────────────────────────────────────────────────── */
+
+.word-comments-modal-input {
+  width: 100%;
+  margin: 12px 0;
+  padding: 8px;
+  resize: vertical;
+  font-size: 14px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+.word-comments-modal-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+}
+
+.word-comments-modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
