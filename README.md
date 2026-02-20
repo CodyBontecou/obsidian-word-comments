@@ -59,6 +59,11 @@ npm run build    # production build
 npm run dev      # development build with sourcemaps
 ```
 
+
+## Inspiration
+
+This plugin was built in response to a request by u/usrnamechecksoutx in [this Reddit thread](https://www.reddit.com/r/ObsidianMD/comments/1r8vw0w/anyone_have_a_plugin_request/) — Word-style inline comments with a sidebar panel.
+
 ## Author
 
 Cody Bontecou
