@@ -40,6 +40,14 @@ This keeps your comments compatible with standard Obsidian rendering — the hig
 
 ## Installation
 
+### From Community Plugins
+
+1. Open **Settings → Community Plugins → Browse**
+2. Search for "Word-Style Comments"
+3. Click **Install**, then **Enable**
+
+### Manual Installation
+
 1. Copy `main.js`, `manifest.json`, and `styles.css` to your vault's `.obsidian/plugins/obsidian-word-comments/` directory
 2. Enable the plugin in Obsidian Settings → Community Plugins
 
